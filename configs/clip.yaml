@@ -1,0 +1,19 @@
+family: clip
+image_size: [224, 224]
+noise: norm_mean
+models:
+  ViT-B/32: {backend: huggingface, name: openai/clip-vit-base-patch32, dtype: float16}
+  ViT-L/14: {backend: huggingface, name: openai/clip-vit-large-patch14, dtype: float16}
+  ConvNeXt-B: {backend: open_clip, name: convnext_base, pretrained: laion400m_s13b_b51k}
+  ConvNeXt-L: {backend: open_clip, name: convnext_large_d, pretrained: laion2b_s26b_b102k_augreg}
+ga:
+  num_iterations: 532
+  num_individuals: 50
+  select: 10
+  pc: 0.6601128568800994
+  pm: null
+  delta: 100
+  shape: [158, 158]
+  thresh: 250
+  cf: 0.0026087181976996187
+  patience: 10

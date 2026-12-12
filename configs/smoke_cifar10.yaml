@@ -1,0 +1,23 @@
+seeds: [0, 1, 2]
+image_ids: "0-1"
+noise: norm_mean
+n_random: 2
+max_tries: 50
+support_fraction: 0.25
+interpreter:
+  num_iterations: 10
+  num_individuals: 12
+  select: 6
+  pc: 0.7
+  pm: null
+  delta: 5
+  shape: [16, 16]
+  thresh: null
+  cf: 0.001
+  patience: 10
+attacker:
+  num_iterations: 2
+  num_individuals: 4
+  select: 2
+  epsilon: 0.06274509803921569
+  max_values: 50

@@ -1,0 +1,18 @@
+family: yolo
+image_size: [224, 224]
+noise: norm_mean
+models:
+  YOLO11n: {weights: yolo11n-cls.pt}
+  YOLO11m: {weights: yolo11m-cls.pt}
+  YOLO11x: {weights: yolo11x-cls.pt}
+ga:
+  num_iterations: 1000
+  num_individuals: 50
+  select: 10
+  pc: 0.7
+  pm: null
+  delta: 5
+  shape: [158, 158]
+  thresh: null
+  cf: 0.001
+  patience: 10
