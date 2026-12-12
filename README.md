@@ -225,35 +225,6 @@ The analysis reports the five comparisons of Table VIII (different seeds; random
 
 CLIP models: `openai/clip-vit-base-patch32`, `openai/clip-vit-large-patch14` (Hugging Face) and OpenCLIP `convnext_base` (`laion400m_s13b_b51k`) and `convnext_large_d` (`laion2b_s26b_b102k_augreg`).
 
-## Reproducibility notes
-
-- The random state is fixed per image (`seed = 50 + crc32(image name) mod 100000`), so any subset of images, in any order and in any number of sessions, gives the same result on the same hardware and library versions.
-- The Section V pipeline was checked to produce bit-identical regions, relevance maps, perturbations and summary statistics to the original research code.
-- GPU kernels, half precision (CLIP) and library versions can change the scores slightly, and the genetic algorithm amplifies small differences, so results for individual images may differ across machines while the aggregated statistics agree.
-
-## Running on Kaggle
-
-```python
-!git clone -q https://github.com/MarcBarreto/beyond-the-signal.git
-%cd beyond-the-signal
-!pip install -q -e .
-!python -m beyond_signal.experiments.ipha_rival10 --config configs/yolo11.yaml --model YOLO11n \
-    --data-root /kaggle/input/custom-rival10 --out /kaggle/working/ipha/yolo/YOLO11n --max-hours 11.5
-```
-
-Sessions are limited to 12 hours. Use `--max-hours` to stop cleanly, save `/kaggle/working` as a dataset, and run the same command in a new session with the previous outputs copied to the output folder; finished images are skipped. To use several sessions in parallel, split the images with `--start` and `--end`.
-
-## Citation
-
-```bibtex
-@article{barreto2026beyond,
-  title   = {Beyond the Signal: Background Bias and Fragility of Optimization-Based Interpretability in Vision Models},
-  author  = {Barreto, Marcelo Henrique L. and Santos, Fl{\'a}vio Arthur O. and Zanchettin, Cl{\'e}ber and Matos, Leonardo N. and Britto, Andr{\'e}},
-  journal = {IEEE Latin America Transactions},
-  year    = {2026}
-}
-```
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
