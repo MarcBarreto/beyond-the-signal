@@ -1,8 +1,23 @@
-# Beyond the Signal
+# Beyond the Signal: Background Bias and Fragility of Optimization-Based Interpretability in Vision Models
 
-Code to reproduce the experiments of **"Beyond the Signal: Background Bias and Fragility of Optimization-Based Interpretability in Vision Models"** (IEEE Latin America Transactions).
+**Paper ID:** IEEE LATAM Submission ID: XXXX
 
-The repository contains:
+**Authors:**
+
+- Marcelo Henrique L. Barreto ([ORCID 0009-0003-0403-5956](https://orcid.org/0009-0003-0403-5956))<sup>1</sup>
+- Flávio Arthur O. Santos ([ORCID 0000-0003-2378-5376](https://orcid.org/0000-0003-2378-5376))<sup>2</sup>
+- Cléber Zanchettin ([ORCID 0000-0001-6421-9747](https://orcid.org/0000-0001-6421-9747))<sup>2</sup>
+- Leonardo N. Matos ([ORCID 0000-0002-6302-3299](https://orcid.org/0000-0002-6302-3299))<sup>1</sup>
+- André Britto ([ORCID 0000-0002-6498-9706](https://orcid.org/0000-0002-6498-9706))<sup>1</sup>
+
+**Affiliations:**
+
+1. Programa de Pós-Graduação em Ciência da Computação (PROCC), Universidade Federal de Sergipe (UFS), São Cristóvão, SE, Brazil
+2. Centro de Informática (CIn), Universidade Federal de Pernambuco (UFPE), Recife, PE, Brazil
+
+**Journal:** IEEE Latin America Transactions
+
+This repository contains the code to reproduce the experiments of the paper. It includes:
 
 - **IPHA-GA**, the region-based genetic-algorithm version of IPHA, used to find the most and the least important rectangular region of an image for a classifier (YOLO11-cls) or an image–text model (CLIP).
 - The **background-bias analysis** on RIVAL-10: overlap between the explanation and the object (IoU and Object Precision), gradient-based baselines with the same pixel budget, and the foreground/background context experiment (Mixed-Same / Mixed-Rand).
